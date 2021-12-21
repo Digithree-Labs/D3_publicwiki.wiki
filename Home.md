@@ -1,1 +1,3 @@
-Welcome to the D3_publicwiki wiki!
+Welcome to the Digithree Labs Public wiki!
+
+
